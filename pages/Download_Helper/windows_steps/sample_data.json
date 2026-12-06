@@ -6,13 +6,13 @@
     {
       "id": "win_step_1",
       "title": "Download ADB Device Manager for Windows",
-      "description": "Download the latest Windows installer (.exe) for ADB Device Manager from the official GitHub releases page.",
+      "description": "Download the latest Windows package (.zip) for ADB Device Manager from the official GitHub releases page.",
       "download_button": true,
       "download": {
-        "label": "Download Windows Installer",
+        "label": "Download Windows Package",
         "type": "direct_latest_from_github",
-        "base_url": "https://github.com/Shrey113/Adb-Device-Manager-2/releases",
-        "file_name": "ADB_Device_Manager_PC_Setup.exe",
+        "base_url": "https://github.com/Shrey113/Adb-Device-Manager-2/releases/latest/download/ADB_Device_Manager_Windows.zip",
+        "file_name": "ADB_Device_Manager_Windows.zip",
         "auto_resolve_latest": true
       },
       "image": "windows_steps/win_step_1.png"
